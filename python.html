@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming Assignment 01</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f3f5;
+            color: #222;
+            margin: 0;
+            padding: 25px;
+            line-height: 1.65;
+        }
+
+        .assignment {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 38px 48px;
+            border: 1px solid #ddd;
+        }
+
+        h1 {
+            text-align: center;
+            color: #17365d;
+            margin-bottom: 5px;
+            font-size: 27px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            border-left: 4px solid #17365d;
+            padding: 10px 16px;
+            background: #f4f7fb;
+            margin: 22px 0;
+        }
+
+        h2 {
+            color: #17365d;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .question {
+            margin: 28px 0;
+            page-break-inside: avoid;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            background: #e8eef7;
+            color: #17365d;
+            padding: 3px 9px;
+            border-radius: 4px;
+            margin-bottom: 6px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+            background: #f0f0f0;
+            padding: 2px 5px;
+        }
+
+        .requirements {
+            border: 1px solid #ddd;
+            padding: 16px 20px;
+            margin-top: 25px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                font-size: 12px;
+            }
+
+            .assignment {
+                max-width: 100%;
+                border: none;
+                padding: 0;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            h2 {
+                font-size: 17px;
+            }
+
+            h3 {
+                font-size: 14px;
+            }
+
+            .question {
+                margin: 18px 0;
+            }
+
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="assignment">
+
+    <h1>PYTHON PROGRAMMING ASSIGNMENT</h1>
+
+    <p class="subtitle">
+        Assignment 01 | Fundamentals of Python Programming
+    </p>
+
+    <div class="intro">
+        <strong>Objective:</strong>
+        Apply Python data types, string operations, Boolean logic,
+        comparison operators, conditional statements, lists and tuples
+        to solve practical programming problems.
+        Focus on correct logic, meaningful variable names and
+        handling different input values.
+    </div>
+
+    <h2>Problem Statements</h2>
+
+    <div class="question">
+        <span class="tag">Question 1 · String Processing and Conditions</span>
+
+        <h3>Username Validation System</h3>
+
+        A website needs a basic username validation program.
+        The program should accept a username from the user and
+        evaluate it according to the following rules:
+
+        <ul>
+            <li>The username must contain at least 5 characters.</li>
+            <li>The username must not contain only spaces.</li>
+            <li>The username must not be equal to "admin",
+                ignoring uppercase and lowercase differences.</li>
+        </ul>
+
+        <strong>Tasks:</strong>
+        <ol>
+            <li>Accept a username using <code>input()</code>.</li>
+            <li>Use appropriate string operations and comparison
+                operators to evaluate the rules.</li>
+            <li>Use conditional statements to print whether the
+                username is valid or invalid.</li>
+            <li>Display a meaningful reason when the username
+                is rejected.</li>
+        </ol>
+
+        <strong>Test your program with:</strong>
+        <code>"Anjali123"</code>, <code>"abc"</code>,
+        <code>"   "</code>, and <code>"ADMIN"</code>.
+    </div>
+
+    <div class="question">
+        <span class="tag">Question 2 · Lists, Tuples and Data Types</span>
+
+        <h3>Student Marks Analysis</h3>
+
+        A teacher stores the marks of five students in a Python list.
+        The same marks must also be represented as a tuple for
+        comparison.
+
+        <strong>Tasks:</strong>
+        <ol>
+            <li>Create a list containing five student marks and
+                convert it into a tuple.</li>
+            <li>Display both collections and their data types.</li>
+            <li>Find and display the highest and lowest marks using
+                appropriate built-in operations.</li>
+            <li>Count how many students scored at least 40 marks.</li>
+            <li>Check whether all marks are within the valid range
+                of 0 to 100 and display the Boolean result.</li>
+            <li>Try changing one element in the list and one element
+                in the tuple. Observe the difference in behaviour.
+                Explain your observation in a comment.</li>
+        </ol>
+
+        <strong>Use this sample data:</strong>
+        <code>[78, 35, 92, 40, 61]</code>
+
+        <strong>Note:</strong> Do not use loops or functions for this
+        assignment; focus on the concepts covered in class.
+    </div>
+
+    <div class="question">
+        <span class="tag">Question 3 · Boolean Logic and Conditions</span>
+
+        <h3>Online Shopping Discount Eligibility</h3>
+
+        An online shopping platform offers discounts based on
+        the order amount and customer membership.
+
+        Apply the following business rules:
+
+        <ul>
+            <li>Orders of ₹5,000 or more qualify for a 15% discount.</li>
+            <li>Members qualify for a 10% discount when the order
+                amount is ₹2,000 or more but less than ₹5,000.</li>
+            <li>All other orders receive no discount.</li>
+            <li>Orders below ₹0 or above ₹1,00,000 are invalid.</li>
+        </ul>
+
+        <strong>Tasks:</strong>
+        <ol>
+            <li>Accept the order amount and membership status
+                ("yes" or "no") from the user.</li>
+            <li>Use string operations to handle membership input
+                without case sensitivity.</li>
+            <li>Use comparison operators and Boolean expressions
+                to validate the order amount.</li>
+            <li>Use conditional statements to determine the
+                applicable discount percentage.</li>
+            <li>Display the original amount, discount amount,
+                final payable amount, and eligibility status.</li>
+        </ol>
+
+        <strong>Test scenarios:</strong>
+        <ul>
+            <li>Order amount ₹6,000; membership: no</li>
+            <li>Order amount ₹3,000; membership: yes</li>
+            <li>Order amount ₹1,500; membership: no</li>
+            <li>Order amount ₹1,00,001; membership: yes</li>
+        </ul>
+    </div>
+
+    <div class="requirements">
+        <h2>Submission Guidelines</h2>
+
+        <ol>
+            <li>Create exactly three separate Python files:
+                <strong>Q1.py, Q2.py and Q3.py</strong>.</li>
+            <li>Each file must contain the complete solution to
+                its corresponding question.</li>
+            <li>Test your code using all the provided test cases
+                wherever applicable.</li>
+            <li>Use meaningful variable names, proper indentation
+                and comments to explain important logic.</li>
+            <li>Upload all three <code>.py</code> files through the
+                Google Form shared by the instructor.</li>
+        </ol>
+
+        <strong>Important:</strong>
+        Submit your own work. Do not submit screenshots in place
+        of Python files. Only use the concepts taught in class.
+    </div>
+
+    <p class="footer">
+        Think logically. Test thoroughly. Write clean code.
+    </p>
+
+</div>
+
+<script>
+    document.addEventListener("keydown", function(event) {
+        if (event.key.toLowerCase() === "p") {
+            event.preventDefault();
+            window.print();
+        }
+    });
+</script>
+
+</body>
+</html>
